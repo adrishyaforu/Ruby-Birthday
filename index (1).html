@@ -32,7 +32,7 @@ const target=Date.parse('2027-02-26T00:00:00+05:45');
 const $=i=>document.getElementById(i);let done=false;
 function heart(){const e=document.createElement('span');e.className='h';e.textContent='♥';e.style.left=Math.random()*95+'vw';e.style.fontSize=14+Math.random()*24+'px';e.style.animationDuration=4+Math.random()*4+'s';document.body.append(e);setTimeout(()=>e.remove(),8000)}
 function tick(){const t=target-Date.now();
-if(t<=0){if(done)return;done=true;$('count').hidden=true;$('title').textContent='Happy birthday, Ashika (Miss Ruby)!';$('msg').textContent='You make every day brighter. I hope today gives you as much joy as you give me. ♥';if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(heart,250);return}
+if(t<=0){if(done)return;done=true;$('count').hidden=true;$('title').textContent='Happy birthday, Ashika (Miss Ruby)!';$('msg').textContent='Dear, I wish you good health and a successful life. May every dream you have come true, may your smile never fade, and may peace and good luck follow you wherever you go. ♥';if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(heart,250);return}
 const s=Math.floor(t/1000);$('d').textContent=Math.floor(s/86400);$('hr').textContent=Math.floor(s/3600)%24;$('m').textContent=Math.floor(s/60)%60;$('s').textContent=s%60}
 tick();setInterval(tick,1000);
 </script></body></html>
